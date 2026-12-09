@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="36" viewBox="0 0 440 36" role="img" aria-labelledby="title">
+  <title id="title">Selected technologies: Python, SQL, PostgreSQL and Git. No proficiency ratings.</title>
+  <g fill="#14283b" stroke="#426079"><rect x=".5" y=".5" width="101" height="35" rx="6"/><rect x="112.5" y=".5" width="79" height="35" rx="6"/><rect x="202.5" y=".5" width="139" height="35" rx="6"/><rect x="352.5" y=".5" width="87" height="35" rx="6"/></g>
+  <g fill="#e7f2fa" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle"><text x="51" y="23">Python</text><text x="152" y="23">SQL</text><text x="272" y="23">PostgreSQL</text><text x="396" y="23">Git</text></g>
+</svg>
